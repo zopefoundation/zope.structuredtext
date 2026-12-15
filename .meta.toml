@@ -25,3 +25,6 @@ additional-rules = [
     "recursive-include src *.stx",
     "recursive-include src *.xml",
     ]
+
+[pre-commit]
+whitespace-exclude = "^src/zope/structuredtext/regressions/"
